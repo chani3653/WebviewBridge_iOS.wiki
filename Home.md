@@ -93,7 +93,7 @@ Web → Bridge → Native → Bridge → Web 구조로 동작한다.
 - [[Troubleshooting]]
 
 ### Demo
-- [[Demo Scenario]]
+- [[Demo]]
 
 ### Future
 - [[Future Improvements]]
