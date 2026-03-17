@@ -14,8 +14,6 @@
 
 ### Web Module
 - [[Web Implementation]]
-- [[UI Structure]]
-- [[Bridge Actions]]
 
 ### Debugging
 - [[Troubleshooting]]
