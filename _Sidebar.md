@@ -19,11 +19,9 @@
 
 ### Debugging
 - [[Troubleshooting]]
-- [[Console Logging]]
-- [[Storage View]]
 
 ### Demo
-- [[Demo Scenario]]
+- [[Demo]]
 
 ### Future
 - [[Future Improvements]]
