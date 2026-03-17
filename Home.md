@@ -91,7 +91,6 @@ Web → Bridge → Native → Bridge → Web 구조로 동작한다.
 
 ### Debugging
 - [[Troubleshooting]]
-- [[Console Logging]]
 
 ### Demo
 - [[Demo Scenario]]
