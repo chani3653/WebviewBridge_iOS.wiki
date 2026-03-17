@@ -100,17 +100,6 @@ Web → Bridge → Native → Bridge → Web 구조로 동작한다.
 
 ---
 
-## 🚀 Recommended Reading Order
-
-1. Architecture
-2. Bridge Design
-3. Communication Protocol
-4. Demo Scenario
-5. Implementation (iOS / Web)
-6. Troubleshooting
-
----
-
 ## 💡 Summary
 
 이 프로젝트는 단순한 WebView 앱이 아니라  
